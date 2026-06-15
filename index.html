@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Context</title>
+<meta name="robots" content="all" />
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+    color: #1a1a1f;
+    background: #fafafa;
+    padding: 0;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.5px; }
+  h2 { font-size: 21px; margin: 40px 0 10px; letter-spacing: -0.2px; }
+  .meta { color: #6a6a72; font-size: 14px; margin: 0 0 28px; }
+  .lede {
+    font-size: 18px; background: #f0eefb; border: 1px solid #d8d2f2;
+    border-radius: 14px; padding: 16px 18px; margin: 0 0 8px;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid #e4e4ea; }
+  th { font-weight: 600; color: #444; }
+  a { color: #c0392b; }
+  code { background: #efeff2; padding: 1px 5px; border-radius: 5px; font-size: 0.9em; }
+  ul { padding-left: 1.2em; }
+  li { margin: 5px 0; }
+  hr { border: none; border-top: 1px solid #e4e4ea; margin: 36px 0; }
+  footer { color: #6a6a72; font-size: 14px; margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8ec; background: #0d0d10; }
+    th { color: #b8b8c0; }
+    .meta, footer { color: #9a9aa1; }
+    th, td, hr { border-color: #26262c; }
+    .lede { background: #1a1730; border-color: #2f2a55; }
+    code { background: #1a1a1f; }
+    a { color: #ff7a87; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Context &middot; Effective 15 June 2026 &middot; Last updated 15 June 2026</p>
+
+  <p class="lede">The short version: <strong>Context is built so that we cannot read your
+  content.</strong> Your messages, photos, voice notes, and journal entries are encrypted
+  on your device with keys that only you and your partner hold. Our servers only ever see
+  unreadable ciphertext. We have no user accounts, run no analytics, show no ads, and do
+  not track you.</p>
+
+  <p>Context (“Context”, “the app”, “we”, “us”) is a private, two-person, end-to-end
+  encrypted space for couples, published by <strong>[Developer / Legal Entity Name]</strong>.
+  This policy explains what data the app handles, what leaves your device, and the choices
+  you have.</p>
+
+  <h2>1. Who this applies to</h2>
+  <p>Context is intended <strong>only for adults aged 18 or older</strong>. It is designed
+  for intimate communication between two consenting partners and may contain adult content.
+  It is not directed to children, and we do not knowingly collect data from anyone under 18.</p>
+
+  <h2>2. The data Context handles</h2>
+  <h3 style="font-size:17px;margin:18px 0 4px">2.1 Never leaves your device</h3>
+  <ul>
+    <li><strong>Your encryption keys</strong> are generated on your device and stored in the
+      iOS Keychain / Android Keystore. Private keys are never transmitted to us or anyone.</li>
+    <li><strong>Your content, at rest</strong> (messages, photos, voice notes, journal entries
+      shared and private, replies) is stored encrypted on your device (AES-256). Private
+      journal entries are never transmitted anywhere.</li>
+    <li><strong>Biometric data:</strong> unlocking “spicy” content uses Face ID / fingerprint /
+      passcode handled entirely by your operating system. We never receive or store it.</li>
+  </ul>
+  <h3 style="font-size:17px;margin:18px 0 4px">2.2 Passes through our servers — as ciphertext only</h3>
+  <ul>
+    <li><strong>Encrypted content in transit:</strong> shared items are sealed on your device
+      and travel to your partner as ciphertext.</li>
+    <li><strong>Offline mailbox:</strong> if your partner is offline, their encrypted,
+      undelivered items are held briefly, then delivered and removed. Never in readable form.</li>
+  </ul>
+  <h3 style="font-size:17px;margin:18px 0 4px">2.3 Operational data the relay stores</h3>
+  <ul>
+    <li><strong>Pairing records</strong> linking your device's public key to your partner's —
+      public keys only, no content, no names.</li>
+    <li><strong>One-time pairing codes</strong>, held ~10 minutes and consumed on first use.</li>
+    <li><strong>Push notification tokens</strong> (from Apple/Google), if you enable notifications.</li>
+    <li><strong>Network metadata:</strong> like any internet service, our relay and hosts
+      receive your device's IP address while connected, to route traffic. We do not profile you.</li>
+  </ul>
+  <h3 style="font-size:17px;margin:18px 0 4px">2.4 What we do not collect</h3>
+  <p>No name, email, phone number, date of birth, account/password, contacts, location,
+  advertising identifiers, or analytics. No ads, no trackers, no engagement metrics (no likes,
+  view counts, or read receipts).</p>
+
+  <h2>3. Notifications</h2>
+  <p>When new content arrives while the app is closed, we send a <strong>content-free</strong>
+  push via Apple (APNs) or Google (FCM). The text is generic (e.g. “💗 New moment”) and
+  <strong>never contains your messages</strong> — the real content stays encrypted in your
+  mailbox and is decrypted only on your device when you open the app.</p>
+
+  <h2>4. Permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Camera</td><td>Take a photo to share with your partner.</td></tr>
+    <tr><td>Microphone</td><td>Record a voice note.</td></tr>
+    <tr><td>Photo library</td><td>Choose a photo to share; save a received photo when you ask.</td></tr>
+    <tr><td>Notifications</td><td>Alert you that your partner sent something (content-free).</td></tr>
+    <tr><td>Face ID / biometrics</td><td>Unlock “spicy” content (handled by your OS).</td></tr>
+  </table>
+  <p>You can revoke any of these in device settings; denying one only disables that feature.</p>
+
+  <h2>5. Service providers (subprocessors)</h2>
+  <p>None receive your decrypted content.</p>
+  <table>
+    <tr><th>Provider</th><th>Role</th><th>Receives</th></tr>
+    <tr><td>Fly.io</td><td>Hosts the relay</td><td>Ciphertext traffic; connection IP</td></tr>
+    <tr><td>Upstash (Redis)</td><td>Temporary encrypted mailbox</td><td>Ciphertext only</td></tr>
+    <tr><td>Apple APNs</td><td>iOS push delivery</td><td>Device token; content-free push</td></tr>
+    <tr><td>Firebase Cloud Messaging</td><td>Android push delivery</td><td>Device token; content-free push</td></tr>
+    <tr><td>Apple App Store / Google Play</td><td>App distribution</td><td>Per their own policies</td></tr>
+  </table>
+
+  <h2>6. Data retention</h2>
+  <ul>
+    <li><strong>On your device:</strong> until you delete it (Unpair &amp; wipe, or uninstall).</li>
+    <li><strong>Encrypted mailbox:</strong> removed on delivery, or after ~7 days for messages/
+      photos/voice/journals and ~60 seconds for “pulses.”</li>
+    <li><strong>Pairing records:</strong> until you unpair (then removed for both devices).</li>
+    <li><strong>Pairing codes:</strong> ~10 minutes or until used.</li>
+    <li><strong>Push tokens:</strong> until you unpair, uninstall, or the OS invalidates them.</li>
+  </ul>
+
+  <h2>7. Your choices and rights</h2>
+  <ul>
+    <li><strong>Unpair &amp; wipe</strong> ends a pairing unilaterally, deletes shared content on
+      your device, and clears your relay mailbox.</li>
+    <li><strong>Uninstall</strong> deletes all on-device data including your keys; content secured
+      with them becomes permanently unrecoverable (zero-knowledge, by design).</li>
+    <li><strong>Access / deletion requests:</strong> we hold no account and no readable content,
+      so there is little to provide or erase beyond your push token and pairing record (both
+      cleared by Unpair &amp; wipe). Contact <a href="mailto:[privacy@yourdomain.com]">[privacy@yourdomain.com]</a>.</li>
+  </ul>
+  <p>Depending on where you live you may have rights under the EU/UK GDPR or California
+  CCPA/CPRA. We honor these at the contact above. We do <strong>not</strong> sell or share
+  personal information for advertising.</p>
+
+  <h2>8. Security — and its honest limits</h2>
+  <p>We use end-to-end encryption (X25519 → HKDF-SHA256 → AES-256-GCM), encryption at rest,
+  and keys stored in your device's secure store, plus a six-emoji check to verify your pairing.
+  Honestly, these protections <strong>cannot</strong>:</p>
+  <ul>
+    <li>protect a compromised, jailbroken, or unlocked device, or one in someone else's hands;</li>
+    <li>stop screenshots, screen recording, or someone photographing your screen — the in-app
+      “spicy” blur and biometric gate control <strong>viewing inside the app only</strong>.</li>
+  </ul>
+  <p>No method of transmission or storage is 100% secure.</p>
+
+  <h2>9. International transfers</h2>
+  <p>Our relay and providers operate primarily in the United States; limited operational data
+  (ciphertext in transit, push tokens, connection metadata) may be processed there and in other
+  countries where our providers operate.</p>
+
+  <h2>10. Children's privacy</h2>
+  <p>Context is for adults (18+) and not directed to children. We do not knowingly collect data
+  from anyone under 18. Contact us if you believe a minor has used the app.</p>
+
+  <h2>11. Changes</h2>
+  <p>We will update the “Last updated” date for any change and notify you in-app for material
+  changes. Continued use after an update means you accept the revised policy.</p>
+
+  <h2>12. Contact</h2>
+  <p><strong>[Developer / Legal Entity Name]</strong><br />
+  <a href="mailto:[privacy@yourdomain.com]">[privacy@yourdomain.com]</a></p>
+
+  <footer>© 2026 [Developer / Legal Entity Name]. Context.</footer>
+</main>
+</body>
+</html>
